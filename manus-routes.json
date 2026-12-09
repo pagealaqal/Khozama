@@ -1,0 +1,44 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "title": "الصفحة الرئيسية"
+    },
+    {
+      "path": "/perfumes.html",
+      "title": "قائمة العطور"
+    },
+    {
+      "path": "/descriptions.html",
+      "title": "قائمة الأسماء العطور ومواصفاته"
+    },
+    {
+      "path": "/prices.html",
+      "title": "قائمة الأسعار"
+    },
+    {
+      "path": "/bestsellers.html",
+      "title": "قائمة الأفضل مبيعا"
+    },
+    {
+      "path": "/offers.html",
+      "title": "قائمة التخفيضات"
+    },
+    {
+      "path": "/gifts.html",
+      "title": "قائمة حاسبة الهدايا"
+    },
+    {
+      "path": "/about.html",
+      "title": "من نحن"
+    },
+    {
+      "path": "/payment.html",
+      "title": "الدفع"
+    },
+    {
+      "path": "/contact.html",
+      "title": "التواصل معنا"
+    }
+  ]
+}

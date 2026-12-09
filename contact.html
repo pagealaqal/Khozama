@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>التواصل معنا | خُزامى</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header"><a class="brand" href="index.html">متجر خُزامى للعطور</a><nav aria-label="القائمة الرئيسية"><a href="index.html">الصفحة الرئيسية</a>
+<a href="perfumes.html">قائمة العطور</a>
+<a href="descriptions.html">قائمة الأسماء العطور ومواصفاته</a>
+<a href="prices.html">قائمة الأسعار</a>
+<a href="bestsellers.html">قائمة الأفضل مبيعا</a>
+<a href="offers.html">قائمة التخفيضات</a>
+<a href="gifts.html">قائمة حاسبة الهدايا</a>
+<a href="about.html">من نحن</a>
+<a href="payment.html">الدفع</a>
+<a href="contact.html">التواصل معنا</a></nav></header>
+<main><h1>تواصل معنا</h1><form id="contactForm"><label for="name">الاسم:</label><input type="text" id="name" placeholder="اكتب اسمك"><label for="email">البريد الإلكتروني:</label><input type="text" id="email" placeholder="example@mail.com"><label for="password">كلمة المرور:</label><input type="password" id="password" placeholder="6 أحرف أو أكثر"><label for="subject">نوع الرسالة:</label><select id="subject"><option value="">-- اختر --</option><option value="inquiry">استفسار</option><option value="order">طلب</option><option value="complaint">شكوى</option><option value="suggestion">اقتراح</option></select><label for="message">الرسالة:</label><textarea id="message" rows="5" placeholder="اكتب رسالتك هنا"></textarea><button type="submit">إرسال</button></form></main>
+<footer><a href="payment.html">الصفحة السابقة</a></footer>
+<script>var storeName = "متجر العطور"; var welcomeLines = ["أهلاً بك في " + storeName, "نسعد بخدمتك", "تواصل معنا"]; for (var i = 0; i < welcomeLines.length; i++) { console.log(welcomeLines[i]); } document.getElementById("contactForm").addEventListener("submit", function (event) { event.preventDefault(); var name = document.getElementById("name").value; var email = document.getElementById("email").value; var password = document.getElementById("password").value; var subject = document.getElementById("subject").value; var message = document.getElementById("message").value; var errors = []; if (name === "" || name.length < 3) errors.push("الاسم لازم يكون 3 أحرف على الأقل"); if (email.indexOf("@") === -1 || email.indexOf(".") === -1) errors.push("البريد الإلكتروني غير صحيح"); if (password.length < 6) errors.push("كلمة المرور لازم تكون 6 أحرف أو أكثر"); if (subject === "") errors.push("اختر نوع الرسالة"); if (message.length < 10) errors.push("الرسالة قصيرة جداً (10 أحرف على الأقل)"); if (errors.length) { var text = "غير مقبول ❌\n"; var j = 0; while (j < errors.length) { text += (j + 1) + "- " + errors[j] + "\n"; j++; } window.alert(text); } else { window.alert("مقبول ✅ شكراً " + name + "، تم إرسال رسالتك بنجاح"); } });</script>
+</body>
+</html>
